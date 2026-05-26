@@ -67,7 +67,8 @@ public class SecurityConfig {
                 "http://localhost",
                 "http://localhost:80",
                 "http://localhost:5173",
-                "http://localhost:5174"));
+                "http://localhost:5174",
+                "https://fashtoll.vercel.app"));
         config.setAllowedMethods(List.of("GET", "POST", "PUT", "DELETE", "OPTIONS"));
         config.setAllowedHeaders(List.of("*"));
         config.setAllowCredentials(true);
