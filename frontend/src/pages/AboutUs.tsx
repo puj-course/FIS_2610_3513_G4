@@ -1,6 +1,6 @@
 import { Navbar } from "../components/Navbar";
 import { Card, CardContent } from "../components/ui/card";
-import { Users, Globe } from "lucide-react"; // Solo importamos lo que realmente usamos
+import { Globe } from "lucide-react"; // Solo importamos lo que realmente usamos
 
 const TEAM = [
   { name: "Alejandro Gonzalez", role: "Arquitecto de SW y Backend Developer", url: "https://github.com/alejandrogonzalezo1055", imageUrl: "/images/Gonzo.jpg" },
