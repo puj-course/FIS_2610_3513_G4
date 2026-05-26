@@ -15,6 +15,11 @@ import AboutUs from "./pages/AboutUs";
 
 import { ProtectedRoute } from "./components/auth/ProtectedRoute";
 
+import axios from 'axios' // 1. Importa axios
+
+// 2. Añade esta configuración global
+axios.defaults.headers.common["ngrok-skip-browser-warning"] = "true";
+
 const queryClient = new QueryClient();
 
 function App() {
@@ -31,7 +36,7 @@ function App() {
             <Route path="/marcas" element={<BrandListing />} />
             <Route path="/marcas/:id" element={<BrandPublicProfile />} />
             <Route path="/sobre-nosotros" element={<AboutUs />} />
-            
+
             {/* Rutas Protegidas */}
             <Route 
               path="/perfil" 
