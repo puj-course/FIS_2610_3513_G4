@@ -3,7 +3,7 @@ import { Card, CardContent } from "../components/ui/card";
 import { Globe } from "lucide-react"; // Solo importamos lo que realmente usamos
 
 const TEAM = [
-  { name: "Alejandro Gonzalez", role: "Arquitecto de SW y Backend Developer", url: "https://github.com/alejandrogonzalezo1055", imageUrl: "/images/Gonzo.jpg" },
+  { name: "Alejandro Gonzalez", role: "Arquitecto de SW y Backend Developer", url: "https://github.com/G0nsog55", imageUrl: "/images/Gonzo.jpeg" },
   { name: "Nicolas Joya", role: "Backend Developer y DB Manager", url: "https://github.com/NicoJoya", imageUrl: "/images/Nico.jpg" },
   { name: "David Mannios", role: "Gestión / Liderazgo DB", url: "https://github.com/davidr125x2", imageUrl: "/images/David.jpg" },
   { name: "Juan Sebastian Ruiz", role: "Frontend Developer", url: "https://github.com/Juanseruiz07", imageUrl: "/images/Sebas.jpg" }
