@@ -72,7 +72,7 @@ public class SecurityConfig {
         // Configuramos los patrones de origen
         config.setAllowedOriginPatterns(List.of("*")); // En producción cámbialo a tu URL de Vercel
         config.setAllowedMethods(List.of("GET", "POST", "PUT", "DELETE", "OPTIONS", "PATCH"));
-        config.setAllowedHeaders(List.of("Authorization", "Content-Type", "Accept"));
+        config.setAllowedHeaders(List.of("Authorization", "Content-Type", "Accept", "ngrok-skip-browser-warning"));
         config.setAllowCredentials(true);
 
         source.registerCorsConfiguration("/**", config);
